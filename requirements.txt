@@ -1,0 +1,14 @@
+# Install torch first with the CUDA index:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+trustmark
+imagehash
+open-clip-torch
+web3
+fastapi
+uvicorn[standard]
+streamlit
+pillow
+opencv-python
+python-dotenv
+pytest
+requests

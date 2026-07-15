@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+chain/artifacts/
+chain/cache/
+eval/realworld/*.jpg
+eval/realworld/*.jpeg
+eval/realworld/*.png
+outputs/
+*.ckpt
+*.pt
+.pytest_cache/
